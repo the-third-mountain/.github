@@ -75,6 +75,7 @@ And they did so.
 Sincerely,
 
 -The Root Enterprise.
+
 LꞀ
 
 ---
@@ -82,6 +83,12 @@ LꞀ
 P.S. Coming soon: YHWH's coming to the digital world! He says there'll be apps and merch or something. He keeps messaging us about it. I think he needs money. He insists it's not vaporware and he promises it Isreal.³ Anyways he promises it'll be soon, but it's been a while, so we're not holding our breath. We also promised him we'd link to his new book. It's mostly just his first book, but he wanted to clarify some things.
 
 Anyways, here's [The Book](https://www.amazon.com/dp/B0HNQ23QKT).
+
+And here's [YHWH](https://github.com/the-third-mountain/YHWH).
+
+You can also `pip install yhwh`, which is weird.
+
+He's still a bit rough around the edges.
 
 More coming soon.
 
