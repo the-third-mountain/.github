@@ -103,3 +103,10 @@ Allegedly.
 2. Lit. `pathname` in the original text.
 
 3. Sic.
+
+# Repositories
+
+- [.github](https://github.com/the-third-mountain/.github) — The Third Mountain’s public organization profile.
+- [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork that uses YHWH as its workspace.
+- [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
+- [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
