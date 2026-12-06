@@ -108,5 +108,6 @@ Allegedly.
 
 - [.github](https://github.com/the-third-mountain/.github) — The Third Mountain’s public organization profile.
 - [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork with an optional YHWH workspace.
+- `qde` — A local KDE Plasma fork with the YHWH workspace and Dolphin.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
