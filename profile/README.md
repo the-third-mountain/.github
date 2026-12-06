@@ -107,6 +107,6 @@ Allegedly.
 # Repositories
 
 - [.github](https://github.com/the-third-mountain/.github) — The Third Mountain’s public organization profile.
-- [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork that uses YHWH as its workspace.
+- [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork with an optional YHWH workspace.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
