@@ -108,5 +108,9 @@ Allegedly.
 
 - [.github](https://github.com/the-third-mountain/.github) — The Third Mountain’s public organization profile.
 - [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork with an optional YHWH workspace.
+- [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for running Codex in chroots, containers, or virtual machines.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
+- [nsh](https://github.com/the-third-mountain/nsh) — Source and build tools for The Nameless, a linked reader with a dictionary, print edition, and ebook.
+- [the-we-board](https://github.com/the-third-mountain/the-we-board) — An Android keyboard that types characters and phrases from keywords and readings.
+- [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
 - [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
