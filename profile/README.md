@@ -111,4 +111,5 @@ Allegedly.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [the-we-board](https://github.com/the-third-mountain/the-we-board) — An Android keyboard that types characters and phrases from keywords and readings.
 - [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
+- [wnix](https://github.com/the-third-mountain/wnix) — The NixOS-derived doubleunix distribution and its bootable Ark installer.
 - [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
