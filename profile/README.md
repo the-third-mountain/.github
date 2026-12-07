@@ -106,7 +106,7 @@ Allegedly.
 
 # Repositories
 
-- [binnamon](https://github.com/the-third-mountain/binnamon) — A Cinnamon desktop fork with an optional YHWH workspace.
+- [benammon](https://github.com/the-third-mountain/benammon) — A Cinnamon desktop fork with an optional YHWH workspace.
 - [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for running Codex in chroots, containers, or virtual machines.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [the-third-mountain.github.io](https://github.com/the-third-mountain/the-third-mountain.github.io) — Source for the [organization’s GitHub Pages site](https://the-third-mountain.github.io/).
