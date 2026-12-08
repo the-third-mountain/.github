@@ -119,6 +119,7 @@ Allegedly.
 - [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — Androgen, the Android workspace for notes, files, and user-defined actions.
 - [yhwh-files](https://github.com/the-third-mountain/yhwh-files) — The standalone Android file manager with script and gesture shortcuts.
 - [yhwh-health](https://github.com/the-third-mountain/yhwh-health) — The Android app for step history, diet logging, and sleep tracking.
+- [yhwh-weather](https://github.com/the-third-mountain/yhwh-weather) — An Android weather app with hourly and seven-day forecasts.
 - [yhwh-alarm](https://github.com/the-third-mountain/yhwh-alarm) — Ten Is Time, an Android clock with alarms, a world map, stopwatch, and timer.
 - [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — Estrogen, the iPhone and iPad workspace.
 
