@@ -108,9 +108,9 @@ Allegedly.
 
 - [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, and manuals.
 - [yhwh-el](https://github.com/the-third-mountain/yhwh-el) — The Electron workspace and the default interface.
-- [yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai) — The Linux console and terminal workspace.
+- [yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai) — The shared Linux console and terminal workspace with Shdi and Shaddai layouts.
 - [yhwh-three](https://github.com/the-third-mountain/yhwh-three) — The spatial filesystem interface.
-- [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The alternate terminal workspace.
+- [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The compatibility package for the framed terminal layout and the older Python client.
 - [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
 - [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
