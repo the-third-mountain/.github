@@ -116,11 +116,11 @@ Allegedly.
 - [wemo](https://github.com/the-third-mountain/wemo) — The Nemo file manager with a transparent shell and executable actions.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
 - [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system and its bootable Ark installer.
-- [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace with a file manager and user-defined actions.
+- [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — Androgen, the Android workspace for notes, files, and user-defined actions.
 - [yhwh-files](https://github.com/the-third-mountain/yhwh-files) — The standalone Android file manager with script and gesture shortcuts.
-- [yhwh-health](https://github.com/the-third-mountain/yhwh-health) — The Android health app.
-- [yhwh-alarm](https://github.com/the-third-mountain/yhwh-alarm) — Ten Is Time, the Android alarm clock.
-- [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — The iOS workspace.
+- [yhwh-health](https://github.com/the-third-mountain/yhwh-health) — The Android app for step history, diet logging, and sleep tracking.
+- [yhwh-alarm](https://github.com/the-third-mountain/yhwh-alarm) — Ten Is Time, an Android clock with alarms, a world map, stopwatch, and timer.
+- [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — Estrogen, the iPhone and iPad workspace.
 
 - [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for running Codex in chroots, containers, or virtual machines.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
