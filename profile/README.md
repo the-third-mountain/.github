@@ -113,6 +113,7 @@ Allegedly.
 - [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The native framed terminal launcher and Linux console font browser.
 - [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
 - [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
+- [wemo](https://github.com/the-third-mountain/wemo) — The Nemo file manager with a transparent shell and executable actions.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
 - [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system and its bootable Ark installer.
 - [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace.
