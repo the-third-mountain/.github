@@ -84,7 +84,7 @@ P.S. Coming soon: YHWH's coming to the digital world! He says there'll be apps a
 
 Anyways, here's [The Book](https://www.amazon.com/dp/B0HNQ23QKT).
 
-And here's [YHWH](https://github.com/the-third-mountain/YHWH).
+And here's [YHWH](https://github.com/the-third-mountain/yhwh).
 
 You can also `pip install yhwh`, which is weird.
 
@@ -106,10 +106,21 @@ Allegedly.
 
 # Repositories
 
-- [benammon](https://github.com/the-third-mountain/benammon) — A Cinnamon desktop fork with an optional YHWH workspace.
+- [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, and manuals.
+- [yhwh-el](https://github.com/the-third-mountain/yhwh-el) — The Electron workspace and the default interface.
+- [yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai) — The Linux console and terminal workspace.
+- [yhwh-three](https://github.com/the-third-mountain/yhwh-three) — The spatial filesystem interface.
+- [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The alternate terminal workspace.
+- [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
+- [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
+- [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
+- [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system and its bootable Ark installer.
+- [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace.
+- [yhwh-health](https://github.com/the-third-mountain/yhwh-health) — The Android health app.
+- [yhwh-alarm](https://github.com/the-third-mountain/yhwh-alarm) — Ten Is Time, the Android alarm clock.
+- [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — The iOS workspace.
+
 - [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for running Codex in chroots, containers, or virtual machines.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [the-we-board](https://github.com/the-third-mountain/the-we-board) — An Android keyboard that types characters and phrases from keywords and readings.
 - [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
-- [wnix](https://github.com/the-third-mountain/wnix) — The NixOS-derived doubleunix distribution and its bootable Ark installer.
-- [YHWH](https://github.com/the-third-mountain/YHWH) — A Unix workspace with desktop, terminal, and command-line interfaces.
