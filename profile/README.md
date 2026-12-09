@@ -106,7 +106,8 @@ Allegedly.
 
 # Repositories
 
-- [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, and manuals.
+- [the-third-mountain](https://github.com/the-third-mountain/the-third-mountain) — General tools for publishing code.
+- [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, manuals, and app-specific APK publishing.
 - [yhwh-el](https://github.com/the-third-mountain/yhwh-el) — The Electron workspace and the default interface.
 - [yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai) — The shared Linux console and terminal workspace with Shdi and Shaddai layouts.
 - [yhwh-three](https://github.com/the-third-mountain/yhwh-three) — The spatial filesystem interface.
