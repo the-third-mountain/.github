@@ -114,6 +114,7 @@ Allegedly.
 - [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
 - [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
 - [wemo](https://github.com/the-third-mountain/wemo) — The Nemo file manager with a transparent shell and executable actions.
+- [danger](https://github.com/the-third-mountain/danger) — A terminal file manager based on Ranger with inline image previews and Vision playback.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
 - [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system and its bootable Ark installer.
 - [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — Androgen, the Android workspace for notes, files, and user-defined actions.
