@@ -106,6 +106,7 @@ Allegedly.
 
 # Repositories
 
+- [.github](https://github.com/the-third-mountain/.github) — The public organization profile and repository catalog.
 - [the-third-mountain](https://github.com/the-third-mountain/the-third-mountain) — General tools for publishing code.
 - [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, manuals, and app-specific APK publishing.
 - [yhwh-el](https://github.com/the-third-mountain/yhwh-el) — The Electron workspace and the default interface.
@@ -114,18 +115,20 @@ Allegedly.
 - [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The native framed terminal launcher and Linux console font browser.
 - [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
 - [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
-- [wemo](https://github.com/the-third-mountain/wemo) — The Nemo file manager with a transparent shell and executable actions.
-- [danger](https://github.com/the-third-mountain/danger) — A terminal file manager based on Ranger with inline image previews and Vision playback.
+- [omen](https://github.com/the-third-mountain/omen) — A fresh fork of the upstream Nemo file manager.
+- [danger](https://github.com/the-third-mountain/danger) — A terminal file manager based on Ranger with inline image previews and Vision playback. Install it from PyPI as [philes](https://pypi.org/project/philes/) and launch it as `danger`.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
-- [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system and its bootable Ark installer.
-- [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — Androgen, the Android workspace for notes, files, and user-defined actions.
+- [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system, and its bootable Ark installer.
 - [yhwh-files](https://github.com/the-third-mountain/yhwh-files) — The standalone Android file manager with script and gesture shortcuts.
 - [yhwh-health](https://github.com/the-third-mountain/yhwh-health) — The Android app for step history, diet logging, and sleep tracking.
 - [yhwh-weather](https://github.com/the-third-mountain/yhwh-weather) — An Android weather app with hourly and seven-day forecasts.
 - [yhwh-alarm](https://github.com/the-third-mountain/yhwh-alarm) — Ten Is Time, an Android clock with alarms, a world map, stopwatch, and timer.
-- [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — Estrogen, the iPhone and iPad workspace.
 
-- [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for running Codex in chroots, containers, or virtual machines.
 - [lord](https://github.com/the-third-mountain/lord) — Unix command-line tools for working with language-model prompts and syncing files with provider directories.
 - [the-we-board](https://github.com/the-third-mountain/the-we-board) — An Android keyboard that types characters and phrases from keywords and readings.
 - [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
+- [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for Codex under chroot, containers, or virtual machines.
+- [the-third-mountain.github.io](https://github.com/the-third-mountain/the-third-mountain.github.io) — Source for the [organization website](https://the-third-mountain.github.io/).
+- [wemo](https://github.com/the-third-mountain/wemo) — A Nemo fork with a transparent Bash shell and executable actions.
+- [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace for notes, files, and user-defined actions.
+- [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — The iPhone and iPad workspace.
