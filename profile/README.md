@@ -107,7 +107,6 @@ Allegedly.
 # Repositories
 
 - [.github](https://github.com/the-third-mountain/.github) — The public organization profile and repository catalog.
-- [the-third-mountain](https://github.com/the-third-mountain/the-third-mountain) — General tools for publishing code.
 - [yhwh](https://github.com/the-third-mountain/yhwh) — The launcher, installer, shell completion, manuals, and app-specific APK publishing.
 - [yhwh-el](https://github.com/the-third-mountain/yhwh-el) — The Electron workspace and the default interface.
 - [yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai) — The shared Linux console and terminal workspace with Shdi and Shaddai layouts.
@@ -127,6 +126,10 @@ Allegedly.
 - [the-we-board](https://github.com/the-third-mountain/the-we-board) — An Android keyboard that types characters and phrases from keywords and readings.
 - [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
 - [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for Codex under chroot, containers, or virtual machines.
-- [the-third-mountain.github.io](https://github.com/the-third-mountain/the-third-mountain.github.io) — Source for the [organization website](https://the-third-mountain.github.io/).
+- [new-human-shell.org](https://new-human-shell.org/) · [Website source](https://github.com/thedynamiclinker/new-human-shell.org) · [GitHub Pages repository](https://github.com/the-third-mountain/the-third-mountain.github.io)
 - [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace for notes, files, and user-defined actions.
 - [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — The iPhone and iPad workspace.
+
+## Shared publishing tools
+
+- [the-third-mountain](https://github.com/thedynamiclinker/the-third-mountain) — General tools for publishing code.
