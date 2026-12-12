@@ -115,7 +115,6 @@ Allegedly.
 - [yhwh-baal](https://github.com/the-third-mountain/yhwh-baal) — The native framed terminal launcher and Linux console font browser.
 - [yhwh-obsidian](https://github.com/the-third-mountain/yhwh-obsidian) — YHWH as an Obsidian community plugin.
 - [yhwh-benammon](https://github.com/the-third-mountain/yhwh-benammon) — The Cinnamon desktop and its YHWH workspace.
-- [omen](https://github.com/the-third-mountain/omen) — A fresh fork of the upstream Nemo file manager.
 - [danger](https://github.com/the-third-mountain/danger) — A terminal file manager based on Ranger with inline image previews and Vision playback. Install it from PyPI as [philes](https://pypi.org/project/philes/) and launch it as `danger`.
 - [yhwh-sinammon](https://github.com/the-third-mountain/yhwh-sinammon) — The GTK and WebKit workspace.
 - [yhwh-os](https://github.com/the-third-mountain/yhwh-os) — Wnix, the NixOS-derived operating system, and its bootable Ark installer.
@@ -129,6 +128,5 @@ Allegedly.
 - [vision](https://github.com/the-third-mountain/vision) — An mpv-based image and video player for Linux virtual consoles and X11 desktops.
 - [ix](https://github.com/the-third-mountain/ix) — Minimal Linux environments for Codex under chroot, containers, or virtual machines.
 - [the-third-mountain.github.io](https://github.com/the-third-mountain/the-third-mountain.github.io) — Source for the [organization website](https://the-third-mountain.github.io/).
-- [wemo](https://github.com/the-third-mountain/wemo) — A Nemo fork with a transparent Bash shell and executable actions.
 - [yhwh-adam](https://github.com/the-third-mountain/yhwh-adam) — The Android workspace for notes, files, and user-defined actions.
 - [yhwh-eve](https://github.com/the-third-mountain/yhwh-eve) — The iPhone and iPad workspace.
